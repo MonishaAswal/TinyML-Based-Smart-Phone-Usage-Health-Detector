@@ -1,0 +1,7 @@
+screen_time,unlocks,night_usage,label
+2,20,0.0,Healthy
+3,30,0.5,Healthy
+4,40,1.0,Moderate
+5,60,1.5,Moderate
+7,80,2.0,Addicted
+9,100,3.0,Addicted
